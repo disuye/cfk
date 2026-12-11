@@ -463,16 +463,12 @@ main > [data-is="card"] { max-inline-size: calc(var(--measure) + 2 * var(--space
 	align-items: start;
 }
 
-@media (min-width: 40rem) {
-	[data-is="gallery"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 52rem) {
+	[data-is="gallery"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
-@media (min-width: 64rem) {
-	[data-is="gallery"] {
-		grid-template-columns: none;
-		grid-auto-flow: column;
-		grid-auto-columns: minmax(0, 1fr);
-	}
+@media (min-width: 90rem) {
+	[data-is="gallery"] { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 
 article > h3, article > h4 {
